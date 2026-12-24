@@ -1,1 +1,1 @@
-{"apk": "Assistant.apk.b64", "version": "0.2.3", "versionCode": 5, "notes": "修获取模型 404：API 地址自动规范化（去末尾斜杠、剥掉误填的 /chat/completions、缺协议补 https），获取模型依次试原样/补 /v1/去 /v1，成功自动修正保存地址；失败说人话并显示试过的地址，提示填到 /v1 为止、或直接手填模型名。设置页加地址示例和手填说明。"}
+{"apk": "Assistant.apk.b64", "version": "0.2.4", "versionCode": 6, "notes": "支持 Responses API：chat 接口被停用（chat_completions_disabled）或 400/404 时自动切 /responses 并记住该地址，设置里也可手动选接口类型；工具调用/记忆/提醒在 Responses 下照常。顺带修安全四处：聊天链接只在内嵌浏览器卡片打开、主窗口禁止跳外部网页（外部脚本读不到本地数据）；凭据免确认只认 https+精确域名，http 明文/子域名/未绑定都要确认；回传打码先打后截断不漏 token；402 报错说人话（没额度去充值或换 key）。"}
